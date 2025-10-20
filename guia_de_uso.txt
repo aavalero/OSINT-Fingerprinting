@@ -1,0 +1,19 @@
+Enumeración pasiva y activa
+1. Para hacer la enumeración pasiva y activa de un dominio ejecuta el script "enumeracion_dominio.py", te pedirá que indiques un dominio, al hacerlo te generará un reporte con formato "nombre_del_dominio:fecha_hora" en la misma ruta del script
+2. En el archivo con el reporte se puede observar la información proporcionada por las herramientas:
+    - WHOIS
+    - crt.sh 
+    - HOST
+    - NSLOOKUP
+    - DNSRECON
+    - SUBLISTER
+Además se han añadido registros CNAME, AAAA y PTR
+
+Análisis de encabezado HTML con NGROK
+1. Ejecutar desde el terminal de Powershell o del propio VisualCode el comando: 
+python3 captura_cabeceras.py --target https://example.com --port 80 --outfile logs/capture.jsonl
+2. A continuación en un terminal ejecutamos ngrok con el mismo puerto indicado en el script:
+ngrok http 80
+3. Desde otra máquina accedemos a la URL proporcionada por el terminal:
+https://nonfestive-coralee-unmashed.ngrok-free.dev
+4. Se generan 2 archivos en ./logs/ con las cabeceras y el resumen de la conexión

@@ -1,0 +1,355 @@
+=== WHOIS ===
+{
+  "domain_name": "MEGACORPONE.COM",
+  "registrar": "Gandi SAS",
+  "registrar_url": "http://www.gandi.net",
+  "reseller": null,
+  "whois_server": "whois.gandi.net",
+  "referral_url": null,
+  "updated_date": "2024-12-22 21:09:21+00:00",
+  "creation_date": [
+    "2013-01-22 23:01:00+00:00",
+    "2013-01-22 22:01:00+00:00"
+  ],
+  "expiration_date": "2026-01-22 23:01:00+00:00",
+  "name_servers": [
+    "NS1.MEGACORPONE.COM",
+    "NS2.MEGACORPONE.COM",
+    "NS3.MEGACORPONE.COM"
+  ],
+  "status": [
+    "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "clientTransferProhibited http://www.icann.org/epp#clientTransferProhibited"
+  ],
+  "emails": [
+    "abuse@support.gandi.net",
+    "3310f82fb4a8f79ee9a6bfe8d672d87e-1696395@contact.gandi.net"
+  ],
+  "dnssec": "unsigned",
+  "name": "Alan Grofield",
+  "org": "MegaCorpOne",
+  "address": "2 Old Mill St",
+  "city": "Rachel",
+  "state": "Nevada",
+  "registrant_postal_code": "89001",
+  "country": "US",
+  "tech_name": "Alan Grofield",
+  "tech_org": "MegaCorpOne",
+  "admin_name": "Alan Grofield",
+  "admin_org": "MegaCorpOne"
+}
+
+=== crt.sh (Certificados) ===
+CN: www.megacorpone.com
+Dominios: ai.megacorpone.com
+www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=E8
+Válido desde: 2025-09-01T00:05:50 hasta: 2025-11-30T00:05:49
+-----------------------------
+CN: www.megacorpone.com
+Dominios: ai.megacorpone.com
+www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=E6
+Válido desde: 2025-07-02T14:30:59 hasta: 2025-09-30T14:30:58
+-----------------------------
+CN: www.megacorpone.com
+Dominios: ai.megacorpone.com
+www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=E6
+Válido desde: 2025-03-18T17:51:36 hasta: 2025-06-16T17:51:35
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R10
+Válido desde: 2025-02-15T07:33:28 hasta: 2025-05-16T07:33:27
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R10
+Válido desde: 2024-12-17T02:32:19 hasta: 2025-03-17T02:32:18
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R11
+Válido desde: 2024-10-17T19:24:44 hasta: 2025-01-15T19:24:43
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R11
+Válido desde: 2024-08-18T20:07:05 hasta: 2024-11-16T20:07:04
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R11
+Válido desde: 2024-06-19T11:55:04 hasta: 2024-09-17T11:55:03
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2024-04-20T09:28:21 hasta: 2024-07-19T09:28:20
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2024-02-20T07:30:57 hasta: 2024-05-20T07:30:56
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-12-22T07:35:28 hasta: 2024-03-21T07:35:27
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-10-23T06:32:13 hasta: 2024-01-21T06:32:12
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-08-24T06:30:38 hasta: 2023-11-22T06:30:37
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-06-25T06:32:09 hasta: 2023-09-23T06:32:08
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-04-26T06:31:26 hasta: 2023-07-25T06:31:25
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2023-02-25T06:49:22 hasta: 2023-05-26T06:49:21
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-12-27T07:09:22 hasta: 2023-03-27T07:09:21
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-10-28T06:34:50 hasta: 2023-01-26T06:34:49
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-08-29T06:35:38 hasta: 2022-11-27T06:35:37
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-06-30T06:35:08 hasta: 2022-09-28T06:35:07
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-05-01T02:16:37 hasta: 2022-07-30T02:16:36
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2022-03-01T07:31:35 hasta: 2022-05-30T07:31:34
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-12-31T07:31:52 hasta: 2022-03-31T07:31:51
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-11-01T06:35:51 hasta: 2022-01-30T06:35:50
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-09-02T06:30:13 hasta: 2021-12-01T06:30:12
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-07-03T12:37:54 hasta: 2021-10-01T12:37:53
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-07-03T12:35:49 hasta: 2021-10-01T12:35:48
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-04-22T07:32:16 hasta: 2021-07-21T07:32:16
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=R3
+Válido desde: 2021-01-20T16:07:17 hasta: 2021-04-20T16:07:17
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2020-10-26T13:22:29 hasta: 2021-01-24T13:22:29
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2020-09-01T04:17:11 hasta: 2020-11-30T04:17:11
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2020-07-01T04:12:12 hasta: 2020-09-29T04:12:12
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2020-04-20T16:50:28 hasta: 2020-07-19T16:50:28
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2020-02-11T20:43:33 hasta: 2020-05-11T20:43:33
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-12-03T12:33:55 hasta: 2020-03-02T12:33:55
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-12-03T12:32:59 hasta: 2020-03-02T12:32:59
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-12-03T12:23:02 hasta: 2020-03-02T12:23:02
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-12-03T12:20:20 hasta: 2020-03-02T12:20:20
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-10-01T15:38:03 hasta: 2019-12-30T15:38:03
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-10-01T15:34:39 hasta: 2019-12-30T15:34:39
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-10-01T13:49:23 hasta: 2019-12-30T13:49:23
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-09-02T10:15:10 hasta: 2019-12-01T10:15:10
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-08-15T14:12:55 hasta: 2019-11-13T14:12:55
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-08-15T12:45:47 hasta: 2019-11-13T12:45:47
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-06-03T12:42:21 hasta: 2019-09-01T12:42:21
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-03-21T10:48:35 hasta: 2019-06-19T10:48:35
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2019-03-01T05:16:06 hasta: 2019-05-30T05:16:06
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2018-12-24T16:36:47 hasta: 2019-03-24T16:36:47
+-----------------------------
+CN: www.megacorpone.com
+Dominios: www.megacorpone.com
+Emisor: C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3
+Válido desde: 2018-10-10T12:33:41 hasta: 2019-01-08T12:33:41
+-----------------------------
+
+=== DNSDumpster (DNS Info) ===
+No se encontraron datos DNS públicos.
+
+=== HOST ===
+megacorpone.com has address 149.56.244.87
+megacorpone.com mail is handled by 10 fb.mail.gandi.net.
+megacorpone.com mail is handled by 50 mail.megacorpone.com.
+megacorpone.com mail is handled by 20 spool.mail.gandi.net.
+megacorpone.com mail is handled by 60 mail2.megacorpone.com.
+
+
+=== NSLOOKUP ===
+Server:		192.168.28.2
+Address:	192.168.28.2#53
+
+Non-authoritative answer:
+Name:	megacorpone.com
+Address: 149.56.244.87
+
+
+
+=== DNSRECON ===
+[*] std: Performing General Enumeration against: megacorpone.com...
+[-] DNSSEC is not configured for megacorpone.com
+[*] 	 SOA ns1.megacorpone.com 51.79.37.18
+[*] 	 NS ns3.megacorpone.com 66.70.207.180
+[*] 	 Bind Version for 66.70.207.180 "9.18.24-1-Debian"
+[*] 	 NS ns2.megacorpone.com 51.222.39.63
+[*] 	 Bind Version for 51.222.39.63 "9.18.24-1-Debian"
+[*] 	 NS ns1.megacorpone.com 51.79.37.18
+[*] 	 Bind Version for 51.79.37.18 "9.18.24-1-Debian"
+[*] 	 MX spool.mail.gandi.net 217.70.178.1
+[*] 	 MX mail2.megacorpone.com 167.114.21.69
+[*] 	 MX fb.mail.gandi.net 217.70.178.217
+[*] 	 MX fb.mail.gandi.net 217.70.178.216
+[*] 	 MX fb.mail.gandi.net 217.70.178.215
+[*] 	 MX mail.megacorpone.com 167.114.21.68
+[*] 	 MX spool.mail.gandi.net 2001:4b98:e00::1
+[*] 	 MX fb.mail.gandi.net 2001:4b98:dc4:8::216
+[*] 	 MX fb.mail.gandi.net 2001:4b98:dc4:8::215
+[*] 	 MX fb.mail.gandi.net 2001:4b98:dc4:8::217
+[*] 	 A megacorpone.com 149.56.244.87
+[*] 	 TXT megacorpone.com google-site-verification=U7B_b0HNeBtY4qYGQZNsEYXfCJ32hMNV3GtC0wWq5pA
+[*] 	 TXT megacorpone.com Try Harder
+[*] Enumerating SRV Records
+[-] No SRV Records Found for megacorpone.com
+
+
+=== SUBLIST3R ===
+www.megacorpone.com
+ai.megacorpone.com
+intranet.megacorpone.com
+support.megacorpone.com
+
+=== REGISTROS CNAME, AAAA, PTR ===
+CNAME:
+megacorpone.com has no CNAME record
+
+AAAA:
+megacorpone.com has no AAAA record
+
+PTR:
+87.244.56.149.in-addr.arpa domain name pointer www.megacorpone.com.
+
